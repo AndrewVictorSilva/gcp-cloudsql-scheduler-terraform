@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars and update with your values
+
+project_id    = "your-gcp-project-id"
+region        = "us-central1"
+instance_name = "your-cloudsql-instance"
+timezone      = "America/New_York"
+
+# Optional: Customize schedules (default: 8 AM - 6 PM Mon-Fri)
+# start_schedule = "0 8 * * 1-5"   # 8 AM Monday-Friday
+# stop_schedule  = "0 18 * * 1-5"  # 6 PM Monday-Friday
